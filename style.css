@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+}
+
+header {
+    background-color: green;
+    display: flex;
+    justify-content: center;
+}
+header h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 38px;
+}
+.livro-receita-area {
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.receita {
+    margin-top: 30px;
+    display: flex;
+    width: 1300px;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 2px 2px 5px black ;
+}
+.receita-nome-area {
+    font-size: 20px;
+    padding-left: 30px;
+    justify-content: center;
+    padding: 30px;
+}
+.receita-nome-area h3 {
+    font-family:  Helvetica, sans-serif;
+    font-size: 19px;
+}
+.descrição {
+    gap: 50px;
+    max-width: 620px;
+    font-size: 17px;
+}
+.Botão-RECIPE{
+    display: flex;
+    margin-left: 26px;
+    padding: 4px 6px;
+    width: 300px;
+    font-size: 17px;
+    background-color: green;
+    font-size: 20px;
+}
+img {
+    height: 170px;
+    width: 170px;
+}
+.imagem-area {
+    display: flex;
+    align-items: center;
+}
+a {
+    color: #000;
+    text-decoration: none;
+}
